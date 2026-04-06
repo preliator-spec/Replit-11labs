@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAVE</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="cave-scene" id="caveScene">
+    <div class="ambient-backlight layer layer--far" aria-hidden="true"></div>
+    <div class="mist mist--rear layer layer--far" aria-hidden="true"></div>
+
+    <div class="cave-geometry cave-geometry--back layer layer--far" aria-hidden="true">
+      <div class="arch"></div>
+      <div class="wall wall--left"></div>
+      <div class="wall wall--right"></div>
+      <div class="floor"></div>
+      <div class="spikes spikes--top">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="light-shaft light-shaft--left layer layer--slow" aria-hidden="true"></div>
+    <div class="light-shaft light-shaft--right layer layer--slow" aria-hidden="true"></div>
+
+    <div class="cave-geometry cave-geometry--mid layer layer--mid" aria-hidden="true">
+      <div class="arch"></div>
+      <div class="wall wall--left"></div>
+      <div class="wall wall--right"></div>
+      <div class="floor"></div>
+      <div class="spikes spikes--top">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="spikes spikes--bottom">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="dust-field layer layer--mid" aria-hidden="true">
+      <span class="dust dust--1"></span>
+      <span class="dust dust--2"></span>
+      <span class="dust dust--3"></span>
+      <span class="dust dust--4"></span>
+      <span class="dust dust--5"></span>
+      <span class="dust dust--6"></span>
+      <span class="dust dust--7"></span>
+      <span class="dust dust--8"></span>
+      <span class="dust dust--9"></span>
+      <span class="dust dust--10"></span>
+    </div>
+
+    <div class="echo-rings" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="reflective-pool layer layer--near" aria-hidden="true"></div>
+    <div class="mist mist--front layer layer--near" aria-hidden="true"></div>
+
+    <section class="chamber" aria-labelledby="app-title">
+      <p class="eyebrow">subterranean voice chamber</p>
+      <h1 id="app-title" class="title">C A V E</h1>
+      <p id="permissionNote" class="permission-note">
+        Give mic access once. The cave keeps listening for this session.
+      </p>
+
+      <button
+        id="micButton"
+        class="mic-button"
+        type="button"
+        aria-describedby="statusText"
+        aria-label="Record your voice"
+      >
+        <span class="mic-button__glow" aria-hidden="true"></span>
+        <svg class="mic-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 8c-6.6 0-12 5.4-12 12v14c0 6.6 5.4 12 12 12s12-5.4 12-12V20c0-6.6-5.4-12-12-12Z"></path>
+          <path d="M50 32a3 3 0 0 0-3 3c0 8.3-6.7 15-15 15s-15-6.7-15-15a3 3 0 0 0-6 0c0 10.7 7.8 19.7 18 21.6V62a3 3 0 0 0 6 0v-5.4C45.2 54.7 53 45.7 53 35a3 3 0 0 0-3-3Z"></path>
+        </svg>
+      </button>
+
+      <p id="statusText" class="status" role="status" aria-live="polite">
+        Unlock the mic and throw your voice into the cave.
+      </p>
+    </section>
+
+    <div class="cave-geometry cave-geometry--front layer layer--near" aria-hidden="true">
+      <div class="wall wall--left"></div>
+      <div class="wall wall--right"></div>
+      <div class="floor"></div>
+      <div class="spikes spikes--bottom">
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
